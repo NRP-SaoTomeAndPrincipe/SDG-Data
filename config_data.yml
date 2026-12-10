@@ -39,14 +39,14 @@ src_dir: ''
 # folder. Further, each item can have any/all of the parameters that class uses.
 # The defaults below show what is used when this is omitted.
 inputs:
-  - class: InputCsvData
+#  - class: InputCsvData
     # This describes the data files, relative to the "src_dir" indicated above.
-    path_pattern: data/*-*.csv
+ #   path_pattern: data/*-*.csv
 #  for data in local xml (SDMX) files 
   - class: InputSdmxMl_Multiple
     path_pattern: data/*.xml
-  #  dimension_map:
-  #    REF_AREA|[COUNTRY CODE]: ''
+    dimension_map:
+      REF_AREA|[ST]: ''
     drop_dimensions:
       - FREQ
       - REPORTING_TYPE
@@ -54,7 +54,7 @@ inputs:
       - TIME_COVERAGE
       - COMMENT_OBS
       - SOURCE_DETAIL
-    dsd: 'LocalRegistry.xml'
+    dsd: 'datastructure.xml'
     import_codes: true
   - class: InputYamlMeta
     path_pattern: custom-config/*-*.yml
