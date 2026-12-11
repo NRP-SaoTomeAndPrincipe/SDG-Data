@@ -98,7 +98,7 @@ translations:
   - class: TranslationInputYaml
     source: translations
   - class: TranslationInputSdmx
-    path_pattern: 'datastructure.xml'
+    source: https://raw.githubusercontent.com/NRP-SaoTomeAndPrincipe/SDG-Data/refs/heads/develop/datastructure.xml
 
 
 # Reporting status extra fields
