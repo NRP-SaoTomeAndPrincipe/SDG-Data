@@ -77,8 +77,8 @@ inputs:
   - class: InputWordMeta
     path_pattern: meta/*.docm
     git: true 
-  - class: InputSdmxMeta
-    meta_suffix: __GLOBAL
+#  - class: InputSdmxMeta
+#    meta_suffix: __GLOBAL
 
 # Translations
 # ------------
@@ -99,6 +99,7 @@ translations:
     source: translations
   - class: TranslationInputSdmx
     source: https://raw.githubusercontent.com/NRP-SaoTomeAndPrincipe/SDG-Data/refs/heads/develop/datastructure.xml
+
 
 # Reporting status extra fields
 # -----------------------------
